@@ -20,5 +20,5 @@ jobs:
       - name: Super-linter
         uses: super-linter/super-linter@v8.2.0 
         env:
-          
+          VALIDATE_JAVA: true
           GITHUB_TOKEN: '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'
