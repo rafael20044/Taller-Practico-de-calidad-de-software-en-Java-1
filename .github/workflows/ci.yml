@@ -22,4 +22,5 @@ jobs:
         env:
           VALIDATE_JAVA: true
           GITHUB_TOKEN: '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'
+          DEFAULT_BRANCH: main
           RUN_LOCAL: true
